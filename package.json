@@ -1,0 +1,18 @@
+{
+  "name": "ff-filas-components-v2",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "check": "node scripts/check.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Bot de filas apostadas de Free Fire em Discord Components V2.",
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "qrcode": "^1.5.4"
+  }
+}
